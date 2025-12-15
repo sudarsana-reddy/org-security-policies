@@ -1,0 +1,6 @@
+{
+  "approved_images": [
+    "ghcr.io/org/base-node:18",
+    "ghcr.io/org/base-java:17"
+  ]
+}
